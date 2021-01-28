@@ -19,7 +19,7 @@ Can be `FirstPerson` or `Positionable` (Third person)
 Defines the visibility of the positionable camera, can be `Visible`, `OnlyInPause` or `Hidden`
 
 ## visibleObjects
-- Walls
+**Walls**
 Can be `Visible`, `Transparent` or `Hidden`
 
 Rest should be self-explanatory. Keep in mind "Notes" off is not compatible with custom notes currently.
@@ -27,22 +27,22 @@ Rest should be self-explanatory. Keep in mind "Notes" off is not compatible with
 ***
 
 ## Smoothfollow
-- position / rotation
+**position / rotation**
 Defines how much smoothing there should be, the lower the number the more smoothing there is
-- forceUpright
+**forceUpright**
 Ignores sideways head tilt making it always upright
 
 ## ModmapExtensions
-- moveWithMap
+**moveWithMap**
 If a Noodle extension map moves / rotates you this camera will follow that movement
-- autoOpaqueWalls
+**autoOpaqueWalls**
 Changes your Wall visibility to `Visible` if you're playing a Noodle or Mapping Extensions map
 
 ## Follow360
 Makes the camera follow the rotation on 360 maps
 
 ## MovementScript
-- scriptList
+**scriptList**
 You can pass a list of movement script names here of which a random one will be picked on every map load
-- fromOrigin
+**fromOrigin**
 When true the `targetPos´ and `targetRot` get overwritten when a movement script is in action
