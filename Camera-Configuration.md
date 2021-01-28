@@ -19,7 +19,7 @@ Can be `FirstPerson` or `Positionable` (Third person)
 Defines the visibility of the positionable camera, can be `Visible`, `OnlyInPause` or `Hidden`
 
 ## previewScreenSize
-Defines the base size of the ingame preview of what this camera sees, can be 0.3 to 3
+Defines the base size of the ingame preview of what this camera sees (For positionable cameras), can be 0.3 to 3
 
 ## visibleObjects
 **Walls**   
