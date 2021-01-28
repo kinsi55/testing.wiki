@@ -17,4 +17,4 @@ These hierarchies are:
 - MultiplayerPlaying > Playing > Menu
 - Replay > Playing > Menu
 
-Custom scenes can be used to toggle to "special" views.
+Custom scenes can be used to toggle to "special" views. If you are on a custom scene and want to switch to whatever scene should instead be active right now you can use "F1" to do that.
