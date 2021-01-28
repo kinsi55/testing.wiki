@@ -18,6 +18,9 @@ Can be `FirstPerson` or `Positionable` (Third person)
 ## worldCamVisibility
 Defines the visibility of the positionable camera, can be `Visible`, `OnlyInPause` or `Hidden`
 
+## previewScreenSize
+Defines the base size of the ingame preview of what this camera sees, can be 0.3 to 3
+
 ## visibleObjects
 **Walls**   
 Can be `Visible`, `Transparent` or `Hidden`
