@@ -27,7 +27,7 @@ Rest should be self-explanatory. Keep in mind "Notes" off is not compatible with
 ***
 
 ## Smoothfollow
-**position / rotation**
+**position / rotation**   
 Defines how much smoothing there should be, the lower the number the more smoothing there is
 
 **forceUpright**   
