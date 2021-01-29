@@ -17,4 +17,4 @@ These hierarchies are:
 - MultiplayerPlaying > Playing > Menu
 - Replay > Playing > Menu
 
-Custom scenes can be used to toggle to "special" views, as an example you could have a "Lightshow" cam you use for breaks as a streamer. If you are on a custom scene and want to switch to whatever scene should instead be active right now you can use "F1" to do that.
+Custom scenes can be used to toggle to "special" views, as an example you could have a "Lightshow" cam you use for breaks as a streamer. If you are on a custom scene and want to switch to the scene that should be active right now you can do that by pressing "F1".
