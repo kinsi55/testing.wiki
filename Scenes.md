@@ -1,6 +1,6 @@
-With Camera Plus you could have multiple profiles and a different set of Cameras per profile, with Camera2 instead you have your pool of all cameras and can enable or disable them per scene.
+With Camera Plus you could have multiple profiles and a different set of cameras per profile, with Camera2 you instead have your pool of all cameras and can enable or disable them per scene.
 
-Currently, there is these scenes:
+Currently, there are these scenes:
 
 - Menu
 - Playing
@@ -9,7 +9,7 @@ Currently, there is these scenes:
 - MultiplayerPlaying
 - Custom1 / Custom2 / Custom3
 
-Scenes have a hierarchy to them, for example, if you do not specify a specific set of cameras for Replays it will try to use the Playing scene instead
+Scenes have a hierarchy to them, for example, if you do not specify a specific set of cameras for replays it will try to use the `Playing` scene instead
 
 These hierarchies are:
 
@@ -17,4 +17,4 @@ These hierarchies are:
 - MultiplayerPlaying > Playing > Menu
 - Replay > Playing > Menu
 
-Custom scenes can be used to toggle to "special" views, as an example you could have a Lightshow cam you use for breaks as a streamer. If you are on a custom scene and want to switch to whatever scene should instead be active right now you can use "F1" to do that.
+Custom scenes can be used to toggle to "special" views, as an example you could have a "Lightshow" cam you use for breaks as a streamer. If you are on a custom scene and want to switch to whatever scene should instead be active right now you can use "F1" to do that.
